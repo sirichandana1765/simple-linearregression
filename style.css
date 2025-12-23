@@ -1,0 +1,50 @@
+.stApp
+{
+    background: linear-gradient(
+        135deg,
+        #c94909 0%,
+        #149baa 50%,
+        #b40747 100%
+    );
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card
+{
+    background-color: #e6edecac;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+h1, h2, h3
+{
+    color: #2b07a0;
+}
+
+/* Metric box */
+
+div[data-testid="metric-container"]
+{
+    background-color: #e60f89ac;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(197, 230, 11, 0.05);
+}
+
+.prediction-box
+{
+    background: linear-gradient(
+        135deg,
+        #a0ddb1,
+        #045420
+    );
+    padding: 22px;
+    border-radius: 14px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #14532d;
+    margin-top: 15px;
+}
